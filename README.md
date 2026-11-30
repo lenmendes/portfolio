@@ -17,4 +17,7 @@ GitHub Pages publica a raiz da branch main. Fazer push em main inicia a publica�
 
 ## Demonstração detalhada do Delfos
 
-`delfos-demo.html` apresenta uma adaptação estática da interface do ERP, usando a marca e a ilustração estática do projeto, com cadastro fictício, matrícula, turmas, notas, comunicados e recebimento simulado. Dados e alterações ficam na memória do navegador; recarregar restaura a amostra. Não é o backend Flask/PostgreSQL nem uma cópia do banco institucional. Os módulos completos são descritos separadamente no estudo de caso. Nenhuma captura do ambiente de teste com cópia de dados reais foi publicada.
+`delfos-demo.html` apresenta uma adaptação estática da interface do ERP, sem logotipos ou ilustrações institucionais, com cadastro fictício, matrícula, turmas, notas, comunicados e recebimento simulado. Dados e alterações ficam na memória do navegador; recarregar restaura a amostra. Não é o backend Flask/PostgreSQL nem uma cópia do banco institucional. Os módulos completos são descritos separadamente no estudo de caso. Nenhuma captura do ambiente de teste com cópia de dados reais foi publicada.
+
+
+A versão atual não inclui os ativos visuais institucionais. A demonstração usa JavaScript independente e dados inventados, sem código Python, templates Jinja, credenciais ou banco do ERP. O nome da rede é mencionado apenas no estudo de caso profissional.
