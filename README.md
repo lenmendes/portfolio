@@ -1,0 +1,15 @@
+# Juliana Helena | Programação e Dados
+
+Portfólio público: https://lenmendes.github.io/portfolio/
+
+Apresentação profissional, estudo de caso do Delfos para a Rio da Prata Educação e do Radar Vagas, ferramenta de uso pessoal com acesso privado.
+
+A demonstração do Delfos é uma representação independente com 12 registros fictícios, sem conexão com o sistema escolar. Não há dados reais de alunos, responsáveis ou funcionários. Os critérios dos indicadores são ilustrativos.
+
+## Editar em outro computador
+
+Clone este repositório, abra a pasta no Codex e edite index.html, style.css, app.js e data.js. Não precisa instalar dependências. Para visualizar, sirva a pasta com um servidor HTTP. Os arquivos devem manter caminhos relativos para funcionar em /portfolio/.
+
+## Publicação
+
+GitHub Pages publica a raiz da branch main. Fazer push em main inicia a publicação. Confira Settings > Pages ou a execução pages-build-deployment. O acesso é público e os dados profissionais foram autorizados pela titular. Não adicione informações privadas do Radar Vagas nem do ambiente escolar.
