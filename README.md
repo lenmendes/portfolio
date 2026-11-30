@@ -21,3 +21,8 @@ GitHub Pages publica a raiz da branch main. Fazer push em main inicia a publica�
 
 
 A versão atual não inclui os ativos visuais institucionais. A demonstração usa JavaScript independente e dados inventados, sem código Python, templates Jinja, credenciais ou banco do ERP. O nome da rede é mencionado apenas no estudo de caso profissional.
+
+
+## Capa de compartilhamento
+
+A imagem original aprovada está em assets/juliana-helena-portfolio-capa.png. O HTML inclui Open Graph e Twitter Card com endereço absoluto, dimensões e texto alternativo. A capa não usa logotipo nem ilustrações institucionais. As redes sociais podem manter a prévia antiga em cache até nova leitura do link.
