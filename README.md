@@ -13,3 +13,8 @@ Clone este repositório, abra a pasta no Codex e edite index.html, style.css, ap
 ## Publicação
 
 GitHub Pages publica a raiz da branch main. Fazer push em main inicia a publicação. Confira Settings > Pages ou a execução pages-build-deployment. O acesso é público e os dados profissionais foram autorizados pela titular. Não adicione informações privadas do Radar Vagas nem do ambiente escolar.
+
+
+## Demonstração detalhada do Delfos
+
+`delfos-demo.html` apresenta uma adaptação estática da interface do ERP, usando a marca e a ilustração estática do projeto, com cadastro fictício, matrícula, turmas, notas, comunicados e recebimento simulado. Dados e alterações ficam na memória do navegador; recarregar restaura a amostra. Não é o backend Flask/PostgreSQL nem uma cópia do banco institucional. Os módulos completos são descritos separadamente no estudo de caso. Nenhuma captura do ambiente de teste com cópia de dados reais foi publicada.
